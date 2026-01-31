@@ -1,0 +1,13 @@
+Main Process (Browser)
+
+Opens tabs (separate processes)
+
+Each Tab Process
+
+Has multiple threads:
+
+Renderer Thread
+
+Network Thread
+
+Script Engine Thread
